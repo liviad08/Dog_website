@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawfect Match | My Playroom</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🐾 Pawfect Match Center</div>
+        <ul class="nav-links">
+            <li><a href="index.html">The Dog House</a></li>
+            <li><a href="playroom.html" class="active">My Playroom</a></li>
+        </ul>
+    </nav>
+
+    <main class="playroom-container">
+        <section class="canvas-panel">
+            <h2 id="playroom-title">Your Playroom</h2>
+            
+            <div class="interactive-stage">
+                <div id="action-bubble" class="action-bubble">Wag Wag!</div>
+                
+                <div class="stage-graphics-container">
+                    <div id="live-dog-emoji" class="main-dog-emoji">💤</div>
+                    <div id="live-item-overlay" class="item-overlay-emoji"></div>
+                </div>
+            </div>
+
+            <div class="status-bar">
+                <span>Mood: <strong id="mood-status">Happy 😊</strong></span>
+                <span>Hunger: <strong id="hunger-status">Full 🍖</strong></span>
+            </div>
+        </section>
+
+        <section class="controls-panel">
+            <h3>Interactive Toybox</h3>
+            <p>Click the cartoon actions below to play with your newly adopted pup!</p>
+            
+            <div class="action-grid">
+                <button class="action-card" onclick="interact('pet')">
+                    <span class="action-icon">👋</span>
+                    <div>
+                        <h4>Pet Dog</h4>
+                        <p>Give gentle head scratches</p>
+                    </div>
+                </button>
+
+                <button class="action-card" onclick="interact('toy')">
+                    <span class="action-icon">🥎</span>
+                    <div>
+                        <h4>Give Chew Toy</h4>
+                        <p>Toss a squeaky neon ball</p>
+                    </div>
+                </button>
+
+                <button class="action-card" onclick="interact('feed')">
+                    <span class="action-icon">🥩</span>
+                    <div>
+                        <h4>Feed Treats</h4>
+                        <p>Give them a juicy steak bone</p>
+                    </div>
+                </button>
+            </div>
+
+            <hr style="border: 1px solid #e0f2fe; margin: 20px 0;">
+            <a href="index.html" class="return-link">← Visit the Dog House to adopt a different breed</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Cartoon Dog Adoption Game | School Web Project 2026</p>
+    </footer>
+
+    <script src="script2.js"></script>
+</body>
+</html>
